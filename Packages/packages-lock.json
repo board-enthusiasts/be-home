@@ -1,5 +1,11 @@
 {
   "dependencies": {
+    "com.be.unity.shared": {
+      "version": "file:../../unity-shared",
+      "depth": 0,
+      "source": "local",
+      "dependencies": {}
+    },
     "com.boardenthusiasts.unity.emulator": {
       "version": "file:C:/Source/board-enthusiasts/unity-tools/Packages/com.boardenthusiasts.unity.emulator",
       "depth": 0,
