@@ -2,6 +2,7 @@
   "dependencies": {
     "com.boardenthusiasts.unity.emulator": "file:C:/Source/board-enthusiasts/unity-tools/Packages/com.boardenthusiasts.unity.emulator",
     "com.boardenthusiasts.unity.gdk": "file:C:/Source/board-enthusiasts/unity-tools/Packages/com.boardenthusiasts.unity.gdk",
+    "com.be.unity.shared": "file:../../unity-shared",
     "com.mackysoft.serializereference-extensions": "file:C:/Source/matt-stroman/Rahmen/Packages/com.mackysoft.serializereference-extensions",
     "com.mattstroman.unity.rahmen": "file:C:/Source/matt-stroman/Rahmen/Packages/com.mattstroman.unity.rahmen",
     "com.mattstroman.unity.rahmen.data": "file:C:/Source/matt-stroman/Rahmen/Packages/com.mattstroman.unity.rahmen.data",
